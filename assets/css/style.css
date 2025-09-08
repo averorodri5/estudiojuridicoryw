@@ -1,18 +1,58 @@
 /*header*/
+body {
+    /*es solo para el index.html*/
 
-.titulo-secundario {
+    background-image: url(../img/tribunales4.png); 
+    background-size:auto;
+    background-position:center;
+    background-repeat: no-repeat;
+    justify-content: center;
+    
 
-    color: rgb(11, 11, 94);
-    text-transform: uppercase;
-    margin-inline-start: 30%
+
+}
+.marca{ /*logo letras ryw en el index*/
+    color: rgb(10, 7, 1);
+    text-transform:uppercase;
+    text-transform:capitalize;
+    font-size: 50px;
+    margin: 30px;
+    padding:inherit;
+    border-color: black;
+    border-width: 5px;
+    border-style:solid;
+    border-radius: 15px;
+    justify-content: center;
+    text-justify: auto;
+
 }
 
-/*main*/
+.titulo-1 {
+
+    color: rgb(243, 241, 237);
+    text-transform: uppercase;
+    font-size: 75px;
+    display: flex;
+    justify-content:center;
+    text-justify:distribute;
+    padding-right: auto;
+    background-position: center;
+    background-attachment:fixed;
+
+}
+
+
+/*main hacer lista extensible*/
 .pages {
     text-transform: capitalize;
-    margin-inline-start: 70%;
+    margin-inline-start: 20%;
+    font-size: 30px;
+    text-decoration-color: rgba(126, 76, 10, 0.376);
 }
+.footer{
 
+    text-size-adjust:unset;
+}
 
 .logo {
 
@@ -24,29 +64,16 @@
 
 }
 
-
-.titulo-1 {
-
-    color: rgb(11, 11, 94);
-    text-transform: uppercase;
-    font-size: 50px;
-    display: flex;
-    justify-content: flex-start;
-    text-justify: distribute;
-
-
-}
-
-
 .description {
 
     text-transform: uppercase;
-    color: rgb(8, 8, 8);
+    color: rgb(13, 8, 8);
     margin-block-start: 20px;
 }
 
 .img {
-    margin-inline-start: 10px ;
+    margin-inline-start: 10px;
+
     width: 50px;
     height: 15px;
 
